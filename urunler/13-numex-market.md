@@ -7,7 +7,7 @@
 > **Numex AI'nın sıfırdan kodladığı uygulamalar — hepsi ücretsiz ve açık kaynak.**
 > İster çalışan halini indir, ister kodunu incele, ister kendine göre değiştir.
 
-| **126** | **8** | **₺0** |
+| **130** | **8** | **₺0** |
 |:---:|:---:|:---:|
 | Uygulama | Kategori | Her zaman ücretsiz |
 
@@ -32,7 +32,7 @@ Bu yüzden Market aynı zamanda Numex'in ne üretebildiğinin **canlı kanıtıd
 | 🤖 **Yapay Zeka** | 4 | AI demoları (ör. sinir ağı çekirdeği görselleştirmesi) |
 | 🛠️ **Araçlar / Yardımcı** | 31 | Kelime sayacı, resim düzenleyici, Markdown defter gibi günlük araçlar |
 | ⚡ **Üretkenlik** | 18 | Randevu sistemi, depo/stok yönetimi, envanter gibi iş araçları |
-| 🖥️ **Web / OS** | 16 | Web tabanlı masaüstü/işletim sistemi deneyimleri |
+| 🖥️ **Web / OS** | 19 | Web tabanlı masaüstü/işletim sistemi deneyimleri |
 | 🎓 **Eğitim** | 3 | Öğrenmeye yardımcı etkileşimli uygulamalar |
 
 ## 🎧 Örnek: Cyber Beats
@@ -51,7 +51,7 @@ Market uygulamaları **dene.numexai.com.tr** üzerinde kurulum gerektirmeden can
 | 🔊 **Ses motoru** | Tüm sesler **saf Web Audio API** ile sentezlenir — tek bir ses dosyası yok |
 | 🎨 **Tasarım** | Neon siberpunk arayüz, durum göstergesi (● ÇALIYOR) |
 
-Bir cümlelik istekten çalışan, test edilmiş ve yayınlanmış bir uygulamaya: Market'teki 126
+Bir cümlelik istekten çalışan, test edilmiş ve yayınlanmış bir uygulamaya: Market'teki 130
 uygulamanın her biri bu hattan geçti.
 
 ## Nasıl kullanılır?
@@ -66,7 +66,7 @@ uygulamanın her biri bu hattan geçti.
 ```mermaid
 flowchart LR
   CORE[🧠 Core — Beyin<br/>otonom üretim] --> FORGE[(🏗️ Forge<br/>kaynak kod)]
-  FORGE --> MARKET[🛍️ Market<br/>126 uygulama]
+  FORGE --> MARKET[🛍️ Market<br/>130 uygulama]
   MARKET -->|indir| USER[👤 Kullanıcı]
   MARKET -->|çatalla| HUB[📦 Hub]
   HUB -->|düzenle| CODEX[🧩 Codex]
