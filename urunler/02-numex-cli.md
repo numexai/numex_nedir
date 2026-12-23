@@ -1,7 +1,7 @@
 # ⌨️ Numex CLI
 
 **Terminal ve IDE'ler için Türkçe, otonom, ajan tabanlı kodlama asistanı.**
-Lisans: MIT · Paket: `@numexai/cli`
+Lisans: paketin içindeki LICENSE dosyası · Kurulum: [numexai.com.tr/cli](https://www.numexai.com.tr/cli)
 
 ![Numex Codex CLI açılış ekranı](../gorseller/cli-codex-acilis.png)
 *`numex` → Terminal sohbeti: Selçuklu yıldızı logosu, sunucu, proje kökü, sürüm, mod ve model bilgisi.*
@@ -10,7 +10,7 @@ Lisans: MIT · Paket: `@numexai/cli`
 
 ```bash
 # npm (Node.js 18+)
-npm install -g @numexai/cli
+npm i -g https://www.numexai.com.tr/numex-cli.tgz
 
 # Windows tek satır (PowerShell)
 irm https://www.numexai.com.tr/install-cli.ps1 | iex

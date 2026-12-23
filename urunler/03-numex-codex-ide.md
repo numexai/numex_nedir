@@ -8,7 +8,7 @@
 
 | İndir | Komut | Boyut |
 |---|---|---|
-| ⬇️ **Masaüstüne indir · Windows** (Numex Codex IDE v2.9.59) | `npm i -g @numexai/cli` | ~162 MB · tamamen Türkçe |
+| ⬇️ **Masaüstüne indir · Windows** (Numex Codex IDE v2.9.59) | [İndir](https://codex.numexai.com.tr) | ~162 MB · tamamen Türkçe |
 
 ```console
 $ numex login
@@ -32,7 +32,7 @@ Numex Codex, aynı **Numex Çekirdeği**'ne üç farklı kapıdan erişir:
 |---|---|---|---|
 | 🌐 **Codex Web** | Tarayıcıda | Yok | "Sohbet eder gibi" hızlı proje üretmek ve yayınlamak isteyenler |
 | 🧩 **Codex IDE / VS Code eklentisi** | Masaüstü | IDE indir ya da eklenti kur | Profesyonel geliştiriciler |
-| ⌨️ **Codex CLI** | Terminal | `npm i -g @numexai/cli` | Terminal, otomasyon, uzak PC ([ayrıntı](02-numex-cli.md)) |
+| ⌨️ **Codex CLI** | Terminal | `npm i -g https://www.numexai.com.tr/numex-cli.tgz` | Terminal, otomasyon, uzak PC ([ayrıntı](02-numex-cli.md)) |
 
 ### Codex Web — tarayıcıda editör
 
@@ -243,7 +243,7 @@ Masaüstüne İndir**.
 
 **VS Code eklentisi:**
 ```bash
-npm install -g @numexai/cli
+npm i -g https://www.numexai.com.tr/numex-cli.tgz
 numex login
 # ardından VS Code'da Numex Codex eklentisini kurun
 ```

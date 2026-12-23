@@ -26,7 +26,7 @@ indeksi, denetim izi (`audit-trail.jsonl`), geri alma noktaları, öğrenilen ha
 ## 2. CLI — terminal ve uzak PC
 
 ```bash
-npm i -g @numexai/cli
+npm i -g https://www.numexai.com.tr/numex-cli.tgz
 numex login
 numex                                   # terminal sohbeti
 numex plan "ödeme modülü ekle"          # sadece plan

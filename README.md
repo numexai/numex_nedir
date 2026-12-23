@@ -258,7 +258,7 @@ Ayrıntılar ve kullanım örnekleri: [Karakter sistemi](urunler/08-karakterler.
 
 ```bash
 # Numex CLI
-npm install -g @numexai/cli
+npm i -g https://www.numexai.com.tr/numex-cli.tgz
 numex basla                        # giriş + menü
 numex "React e-ticaret arayüzü oluştur"
 numex plan "ödeme modülü ekle"     # sadece plan, kod değişikliği yok
