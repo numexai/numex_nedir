@@ -27,13 +27,13 @@ Bu yüzden Market aynı zamanda Numex'in ne üretebildiğinin **canlı kanıtıd
 
 | Kategori | Uygulama | Ne var? |
 |---|:---:|---|
-| 🎮 **Oyunlar** | 15 | Tarayıcıda ve masaüstünde çalışan otonom üretilmiş oyunlar |
-| 🧪 **Simülasyon** | 25 | Etkileşimli simülasyonlar ve görselleştirmeler |
-| 🤖 **Yapay Zeka** | 4 | AI demoları (ör. sinir ağı çekirdeği görselleştirmesi) |
-| 🛠️ **Araçlar / Yardımcı** | 31 | Kelime sayacı, resim düzenleyici, Markdown defter gibi günlük araçlar |
-| ⚡ **Üretkenlik** | 18 | Randevu sistemi, depo/stok yönetimi, envanter gibi iş araçları |
-| 🖥️ **Web / OS** | 19 | Web tabanlı masaüstü/işletim sistemi deneyimleri |
-| 🎓 **Eğitim** | 3 | Öğrenmeye yardımcı etkileşimli uygulamalar |
+| 🎮 **Oyunlar** | 16 | Tarayıcıda ve masaüstünde çalışan otonom üretilmiş oyunlar |
+| 🧪 **Simülasyon** | 22 | Etkileşimli simülasyonlar ve görselleştirmeler |
+| 🤖 **Yapay Zeka** | 5 | AI demoları (ör. sinir ağı çekirdeği görselleştirmesi) |
+| 🛠️ **Araçlar / Yardımcı** | 29 | Kelime sayacı, resim düzenleyici, Markdown defter gibi günlük araçlar |
+| ⚡ **Üretkenlik** | 15 | Randevu sistemi, depo/stok yönetimi, envanter gibi iş araçları |
+| 🖥️ **Web / OS** | 29 | Web tabanlı masaüstü/işletim sistemi deneyimleri |
+| 🎓 **Eğitim** | 6 | Öğrenmeye yardımcı etkileşimli uygulamalar |
 
 ## 🎧 Örnek: Cyber Beats
 
