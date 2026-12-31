@@ -7,7 +7,7 @@
 > **Bilgisayar, yapay zeka ve yazılım dünyasını herkesin anlayacağı sade Türkçe ile anlatıyoruz.**
 > Öğrenmek isteyen herkes için — ücretsiz ve özgür.
 
-| **28** | **8** | **₺0** |
+| **207** | **8** | **₺0** |
 |:---:|:---:|:---:|
 | Makale | Kategori | Her zaman ücretsiz |
 

@@ -49,7 +49,7 @@ Türkçe'ye ve Türk kullanıcısına özel — verileri Türkiye'de, KVKK uyuml
 <b>🛍️ Numex Market</b> — Numex'in kendi yazdığı 138 ücretsiz, açık kaynak uygulama<br>
 <a href="https://market.numexai.com.tr">market.numexai.com.tr</a> · <a href="urunler/13-numex-market.md">ayrıntı</a></td>
 <td width="50%"><a href="https://pedia.numexai.com.tr"><img src="gorseller/kart-pedia.png" alt="Numexpedia — özgür Türkçe ansiklopedi"></a>
-<b>📖 Numexpedia</b> — bilgisayar ve yapay zekâ, sade Türkçe ile; 28 makale<br>
+<b>📖 Numexpedia</b> — bilgisayar ve yapay zekâ, sade Türkçe ile; 207 makale<br>
 <a href="https://pedia.numexai.com.tr">pedia.numexai.com.tr</a> · <a href="urunler/14-numexpedia.md">ayrıntı</a></td>
 </tr>
 </table>
@@ -91,7 +91,7 @@ Türkçe'ye ve Türk kullanıcısına özel — verileri Türkiye'de, KVKK uyuml
 | **%100** | KVKK uyumu | Veriler Türkiye'de |
 | **100.000** | Hediye token | Geliştirici API'sinde ilk kayıtta |
 | **138** | Açık kaynak uygulama | Numex Market · 8 kategori · ₺0 |
-| **28** | Türkçe makale | Numexpedia · 8 kategori |
+| **207** | Türkçe makale | Numexpedia · 8 kategori |
 | **16+** | Aile üyesi | Uygulamalar · Geliştirici araçları · Platform & topluluk |
 
 **Tek hesap, tüm ekosistem:** Google veya GitHub ile bir kez giriş yapın; web uygulaması, CLI,
@@ -159,14 +159,14 @@ flowchart TB
 |---|---|---|---|---|
 | 💬 | **Numex AI** | Herkes | Türkçe sohbet, kod, görsel, ses, belge analizi, web araması, karakterler, Agent modu | [→](urunler/01-numex-ai-platform.md) |
 | 🎓 | **Numex Okul** | Öğrenci · veli · öğretmen | Bir AI soruyu üretir, ikinci AI doğrular; LGS/TYT/AYT/ehliyet; ekranda çöz veya PDF | [→](urunler/11-numex-okul.md) |
-| 🧩 | **Numex Codex** | Geliştirici | Türkçe kod ajanı: Web editör, masaüstü IDE (v2.9.59), VS Code eklentisi; Sohbet · Plan · Otonom · Hata Avcısı | [→](urunler/03-numex-codex-ide.md) |
+| 🧩 | **Numex Codex** | Geliştirici | Türkçe kod ajanı: Web editör, masaüstü IDE (v2.9.82), VS Code eklentisi; Sohbet · Plan · Otonom · Hata Avcısı | [→](urunler/03-numex-codex-ide.md) |
 | 🛍️ | **Numex Market** | Herkes | Numex'in otonom ürettiği 138 ücretsiz, açık kaynak uygulama; 8 kategori | [→](urunler/13-numex-market.md) |
-| ⌨️ | **Numex CLI** | Geliştirici | Terminalde otonom ajan (v3.3.10), misyon/plan modu, uzaktan PC köprüsü, MCP | [→](urunler/02-numex-cli.md) |
+| ⌨️ | **Numex CLI** | Geliştirici | Terminalde otonom ajan (v3.3.21), misyon/plan modu, uzaktan PC köprüsü, MCP | [→](urunler/02-numex-cli.md) |
 | 🧰 | **Codex SDK** | Geliştirici | Çekirdeği uygulamana göm: chat · embeddings · images · models · search · CLI Bridge | [→](urunler/05-api-ve-sdk.md) |
 | 🔌 | **Developer API** | Yazılım ekipleri | REST v1; `numex-pro` · `fast` · `think` · `vision` · `code`; streaming, function calling; ilk kayıtta 100K token | [→](urunler/05-api-ve-sdk.md) |
 | 📦 | **Numex Hub** | Geliştirici | Deposunu bilen AI; Topluluk Vitrini, Trend Depolar, Canlı Akış, çatalla | [→](urunler/06-hub-ve-forge.md) |
 | 🏗️ | **Numex Forge** | Geliştirici | Gitea tabanlı Türkçe Git sunucusu: konular, değişiklik istekleri, kilometre taşları | [→](urunler/06-hub-ve-forge.md) |
-| 📖 | **Numexpedia** | Herkes | 28 makale, 8 kategori; bilgisayar, AI ve yazılım sade Türkçe ile | [→](urunler/14-numexpedia.md) |
+| 📖 | **Numexpedia** | Herkes | 207 makale, 8 kategori; bilgisayar, AI ve yazılım sade Türkçe ile | [→](urunler/14-numexpedia.md) |
 | 🎮 | **Oyun Bahçesi** | 7'den 70'e | Otonom üretilmiş oyunlar | [→](urunler/16-oyun-bahcesi.md) |
 | 🏛️ | **Numex Core** | Çekirdek | Swarm Council, FinishGate, Self-Healing, Omni-Vision, 3 katmanlı çıkarım | [→](urunler/04-numex-core.md) |
 | 🔬 | **DeepView™** | Herkes / kurumsal | Çoklu uzman orkestratörü, Master Plan, 6 katmanlı düşünce | [→](urunler/07-deepview.md) |
@@ -331,7 +331,7 @@ KDV dahil, şeffaf. Yıllık ödemede **2 ay bedava**.
 | **2024** | **Detective Mode™** — çoklu model tartışma ve hakem sistemi. |
 | **2025** | **v3.0** — sıfırdan yeniden yazım: Pipeline, karakterler, planlar, Dış API (`/v1/chat/completions`), admin paneli, çift sunucu. **DeepView™ v1.0** (Mart). |
 | **2026 Şubat** | **v3.1** — ilk genel kullanıcı sürümü: Pro/Fast/Vision/Code, paylaşılabilir sohbetler, misafir kullanım, OAuth, Codex editörü. |
-| **2026** | **Numex Ailesi**: Codex IDE v2.9.59 & CLI v3.3.10, Okul, Market (138 uygulama), Numexpedia, Hub & Forge, Oyun Bahçesi; aynı ekipten **Pusulam** ve **PC Doktoru v3.1**. |
+| **2026** | **Numex Ailesi**: Codex IDE v2.9.82 & CLI v3.3.21, Okul, Market (138 uygulama), Numexpedia, Hub & Forge, Oyun Bahçesi; aynı ekipten **Pusulam** ve **PC Doktoru v3.1**. |
 
 **Kurucu — Nurullah Şahin** · Kurucu & AI Mimarı. Sivas Gürün kökenli, İstanbul'da yaşayan teknoloji
 girişimcisi; 2010'dan bu yana yapay zeka ve makine öğrenmesi alanında çalışıyor. Panorama Istanbul

@@ -38,7 +38,7 @@ web/OS, diğer).
 **📦 Hub** — keşfet & çatalla; Topluluk Vitrini ve canlı akış.
 **🏗️ Forge** — Gitea tabanlı Türkçe Git sunucusu.
 **📖 Numexpedia** — [pedia.numexai.com.tr](https://pedia.numexai.com.tr): *"Bilgisayar, yapay zeka ve
-yazılım dünyasını herkesin anlayacağı sade Türkçe ile"* — 28 makale, 8 kategori, özgür ve ücretsiz.
+yazılım dünyasını herkesin anlayacağı sade Türkçe ile"* — 207 makale, 8 kategori, özgür ve ücretsiz.
 **🎮 Oyun Bahçesi** — 7'den 70'e oyunlar.
 
 ## 🤝 Aynı ekipten

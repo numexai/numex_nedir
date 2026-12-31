@@ -9,7 +9,7 @@
 | 2025 | **v3.0** | Sıfırdan yeniden yazım: Türkçe odaklı altyapı, Pipeline (Boru Sistemi), sohbet + kod + belge analizi, karakter sistemi, KVKK uyumlu işleme, planlar (Free/Basic/Pro/Advanced/Kurumsal), Dış API (`/v1/chat/completions`), admin paneli, çift sunucu, çoklu sağlayıcı, Serper web arama |
 | Mart 2025 | DeepView v1.0 | Çoklu uzman orkestratörü, 6 katmanlı görselleştirme |
 | Şubat 2026 | **v3.1** | İlk genel kullanıcı sürümü (aşağıda) |
-| 2026 | Aile | Codex IDE v2.9.59, CLI v3.3.10, Okul, Market, Numexpedia, Hub & Forge, Oyun Bahçesi, Pusulam, PC Doktoru v3.1 |
+| 2026 | Aile | Codex IDE v2.9.82, CLI v3.3.21, Okul, Market, Numexpedia, Hub & Forge, Oyun Bahçesi, Pusulam, PC Doktoru v3.1 |
 
 ## v3.1 — Şubat 2026
 

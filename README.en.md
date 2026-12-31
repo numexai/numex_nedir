@@ -39,7 +39,7 @@ Turkish-first by design — data stays in Türkiye, KVKK (Turkish GDPR) complian
 <b>🛍️ Numex Market</b> — 138 free, open-source apps Numex built by itself<br>
 <a href="https://market.numexai.com.tr">market.numexai.com.tr</a> · <a href="urunler/13-numex-market.md">details</a></td>
 <td width="50%"><a href="https://pedia.numexai.com.tr"><img src="gorseller/kart-pedia.png" alt="Numexpedia — özgür Türkçe ansiklopedi"></a>
-<b>📖 Numexpedia</b> — computing and AI explained in plain Turkish; 28 articles<br>
+<b>📖 Numexpedia</b> — computing and AI explained in plain Turkish; 207 articles<br>
 <a href="https://pedia.numexai.com.tr">pedia.numexai.com.tr</a> · <a href="urunler/14-numexpedia.md">details</a></td>
 </tr>
 </table>
@@ -55,7 +55,7 @@ Turkish-first by design — data stays in Türkiye, KVKK (Turkish GDPR) complian
 | **5-stage** | Pipeline that turns every answer into natural Turkish |
 | **128K** | Token context window |
 | **138** | Open-source apps in Numex Market, all built autonomously |
-| **28** | Articles in Numexpedia, a free Turkish encyclopedia |
+| **207** | Articles in Numexpedia, a free Turkish encyclopedia |
 | **2 × 256 GB** | RAM, dual-server infrastructure in Türkiye |
 | **100,000** | Free API tokens on sign-up |
 
@@ -99,9 +99,9 @@ flowchart TB
 |---|---|---|---|
 | 💬 **Numex AI** | Everyone | Turkish chat, code, documents, web search, vision, voice, cultural characters, Agent mode | [numexai.com.tr](https://numexai.com.tr) |
 | 🎓 **Numex Okul** | Students, parents, teachers | One AI writes each question, a second AI solves it independently; mismatches are discarded. LGS/TYT/AYT exam prep, driving test; solve on screen or export PDF | [okul.numexai.com.tr](https://okul.numexai.com.tr) |
-| 🧩 **Numex Codex** | Developers | Turkish coding agent: browser editor, desktop IDE (v2.9.59, VS Code based), VS Code extension. Modes: Chat · Plan · Autonomous · Bug Hunter | [codex.numexai.com.tr](https://codex.numexai.com.tr) |
+| 🧩 **Numex Codex** | Developers | Turkish coding agent: browser editor, desktop IDE (v2.9.82, VS Code based), VS Code extension. Modes: Chat · Plan · Autonomous · Bug Hunter | [codex.numexai.com.tr](https://codex.numexai.com.tr) |
 | 🛍️ **Numex Market** | Everyone | 138 free, open-source apps Numex built autonomously, in 8 categories — try live, read the source, fork | [market.numexai.com.tr](https://market.numexai.com.tr) |
-| ⌨️ **Numex CLI** | Developers | Autonomous agent in the terminal (v3.3.10): plan mode, long-running missions, undo, offline via Ollama, remote-PC bridge, MCP | `npm i -g https://www.numexai.com.tr/numex-cli.tgz` |
+| ⌨️ **Numex CLI** | Developers | Autonomous agent in the terminal (v3.3.21): plan mode, long-running missions, undo, offline via Ollama, remote-PC bridge, MCP | `npm i -g https://www.numexai.com.tr/numex-cli.tgz` |
 | 🧰 **Codex SDK** | Developers | chat · embeddings · images · models · search + a CLI Bridge to embed the agent anywhere | `npm i numexcodex-sdk` |
 | 🔌 **Developer API** | Teams | REST v1 with `numex-pro`, `numex-fast`, `numex-think`, `numex-vision`, `numex-code`; streaming, function calling | [API docs](urunler/05-api-ve-sdk.md) |
 | 📦 **Numex Hub** | Developers | AI that knows your repo: ask for a change, review it, apply → committed. Community showcase, trending repos, live feed | [hub.numexai.com.tr](https://hub.numexai.com.tr) |
