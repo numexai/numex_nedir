@@ -12,7 +12,7 @@ motorunu çalıştırır.
 | | Kurulum | Ne zaman? |
 |---|---|---|
 | 🌐 **Codex Web** | Yok, tarayıcıda | Hızlı prototip; *"hesap makinesi yap"* → dosyalar editöre yazılır, önizleme güncellenir, **Yayınla** |
-| 🧩 **Codex IDE** (v2.9.82, ~224 MB) | Windows masaüstü | Günlük profesyonel geliştirme |
+| 🧩 **Codex IDE** (v2.9.82, ~225 MB) | Windows masaüstü | Günlük profesyonel geliştirme |
 | 🧩 **VS Code eklentisi** | Mevcut VS Code'a | Alışkanlığınızı bozmadan |
 
 IDE'deki asistan **Numex Çözüm** dört modda çalışır: **Sohbet** (soru-cevap), **Plan** (kod

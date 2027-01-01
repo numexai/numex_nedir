@@ -8,7 +8,7 @@
 
 | İndir | Komut | Boyut |
 |---|---|---|
-| ⬇️ **Masaüstüne indir · Windows** (Numex Codex IDE v2.9.82) | [İndir](https://codex.numexai.com.tr) | ~224 MB · tamamen Türkçe |
+| ⬇️ **Masaüstüne indir · Windows** (Numex Codex IDE v2.9.82) | [İndir](https://codex.numexai.com.tr) | ~225 MB · tamamen Türkçe |
 
 ```console
 $ numex login
