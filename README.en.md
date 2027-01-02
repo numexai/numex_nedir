@@ -99,9 +99,9 @@ flowchart TB
 |---|---|---|---|
 | 💬 **Numex AI** | Everyone | Turkish chat, code, documents, web search, vision, voice, cultural characters, Agent mode | [numexai.com.tr](https://numexai.com.tr) |
 | 🎓 **Numex Okul** | Students, parents, teachers | One AI writes each question, a second AI solves it independently; mismatches are discarded. LGS/TYT/AYT exam prep, driving test; solve on screen or export PDF | [okul.numexai.com.tr](https://okul.numexai.com.tr) |
-| 🧩 **Numex Codex** | Developers | Turkish coding agent: browser editor, desktop IDE (v2.9.82, VS Code based), VS Code extension. Modes: Chat · Plan · Autonomous · Bug Hunter | [codex.numexai.com.tr](https://codex.numexai.com.tr) |
+| 🧩 **Numex Codex** | Developers | Turkish coding agent: browser editor, desktop IDE (v2.9.84, VS Code based), VS Code extension. Modes: Chat · Plan · Autonomous · Bug Hunter | [codex.numexai.com.tr](https://codex.numexai.com.tr) |
 | 🛍️ **Numex Market** | Everyone | 138 free, open-source apps Numex built autonomously, in 8 categories — try live, read the source, fork | [market.numexai.com.tr](https://market.numexai.com.tr) |
-| ⌨️ **Numex CLI** | Developers | Autonomous agent in the terminal (v3.3.21): plan mode, long-running missions, undo, offline via Ollama, remote-PC bridge, MCP | `npm i -g https://www.numexai.com.tr/numex-cli.tgz` |
+| ⌨️ **Numex CLI** | Developers | Autonomous agent in the terminal (v3.3.23): plan mode, long-running missions, undo, offline via Ollama, remote-PC bridge, MCP | `npm i -g https://www.numexai.com.tr/numex-cli.tgz` |
 | 🧰 **Codex SDK** | Developers | chat · embeddings · images · models · search + a CLI Bridge to embed the agent anywhere | `npm i numexcodex-sdk` |
 | 🔌 **Developer API** | Teams | REST v1 with `numex-pro`, `numex-fast`, `numex-think`, `numex-vision`, `numex-code`; streaming, function calling | [API docs](urunler/05-api-ve-sdk.md) |
 | 📦 **Numex Hub** | Developers | AI that knows your repo: ask for a change, review it, apply → committed. Community showcase, trending repos, live feed | [hub.numexai.com.tr](https://hub.numexai.com.tr) |

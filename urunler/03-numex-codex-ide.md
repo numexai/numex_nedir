@@ -1,6 +1,6 @@
 # 🧩 Numex Codex — Web, IDE ve CLI
 
-🔗 **[codex.numexai.com.tr](https://codex.numexai.com.tr)** · IDE **v2.9.82** · CLI **v3.3.21**
+🔗 **[codex.numexai.com.tr](https://codex.numexai.com.tr)** · IDE **v2.9.84** · CLI **v3.3.23**
 
 > **TÜRKÇE KOD AJANI — Editörüne Türkçe düşünen bir kod ajanı.**
 > Türkçe konuşan AI kod editörü. Hazır masaüstü uygulaması, VS Code eklentisi veya komut satırı —
@@ -8,7 +8,7 @@
 
 | İndir | Komut | Boyut |
 |---|---|---|
-| ⬇️ **Masaüstüne indir · Windows** (Numex Codex IDE v2.9.82) | [İndir](https://codex.numexai.com.tr) | ~225 MB · tamamen Türkçe |
+| ⬇️ **Masaüstüne indir · Windows** (Numex Codex IDE v2.9.84) | [İndir](https://codex.numexai.com.tr) | ~225 MB · tamamen Türkçe |
 
 ```console
 $ numex login

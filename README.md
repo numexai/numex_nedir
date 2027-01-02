@@ -159,9 +159,9 @@ flowchart TB
 |---|---|---|---|---|
 | 💬 | **Numex AI** | Herkes | Türkçe sohbet, kod, görsel, ses, belge analizi, web araması, karakterler, Agent modu | [→](urunler/01-numex-ai-platform.md) |
 | 🎓 | **Numex Okul** | Öğrenci · veli · öğretmen | Bir AI soruyu üretir, ikinci AI doğrular; LGS/TYT/AYT/ehliyet; ekranda çöz veya PDF | [→](urunler/11-numex-okul.md) |
-| 🧩 | **Numex Codex** | Geliştirici | Türkçe kod ajanı: Web editör, masaüstü IDE (v2.9.82), VS Code eklentisi; Sohbet · Plan · Otonom · Hata Avcısı | [→](urunler/03-numex-codex-ide.md) |
+| 🧩 | **Numex Codex** | Geliştirici | Türkçe kod ajanı: Web editör, masaüstü IDE (v2.9.84), VS Code eklentisi; Sohbet · Plan · Otonom · Hata Avcısı | [→](urunler/03-numex-codex-ide.md) |
 | 🛍️ | **Numex Market** | Herkes | Numex'in otonom ürettiği 138 ücretsiz, açık kaynak uygulama; 8 kategori | [→](urunler/13-numex-market.md) |
-| ⌨️ | **Numex CLI** | Geliştirici | Terminalde otonom ajan (v3.3.21), misyon/plan modu, uzaktan PC köprüsü, MCP | [→](urunler/02-numex-cli.md) |
+| ⌨️ | **Numex CLI** | Geliştirici | Terminalde otonom ajan (v3.3.23), misyon/plan modu, uzaktan PC köprüsü, MCP | [→](urunler/02-numex-cli.md) |
 | 🧰 | **Codex SDK** | Geliştirici | Çekirdeği uygulamana göm: chat · embeddings · images · models · search · CLI Bridge | [→](urunler/05-api-ve-sdk.md) |
 | 🔌 | **Developer API** | Yazılım ekipleri | REST v1; `numex-pro` · `fast` · `think` · `vision` · `code`; streaming, function calling; ilk kayıtta 100K token | [→](urunler/05-api-ve-sdk.md) |
 | 📦 | **Numex Hub** | Geliştirici | Deposunu bilen AI; Topluluk Vitrini, Trend Depolar, Canlı Akış, çatalla | [→](urunler/06-hub-ve-forge.md) |
@@ -331,7 +331,7 @@ KDV dahil, şeffaf. Yıllık ödemede **2 ay bedava**.
 | **2024** | **Detective Mode™** — çoklu model tartışma ve hakem sistemi. |
 | **2025** | **v3.0** — sıfırdan yeniden yazım: Pipeline, karakterler, planlar, Dış API (`/v1/chat/completions`), admin paneli, çift sunucu. **DeepView™ v1.0** (Mart). |
 | **2026 Şubat** | **v3.1** — ilk genel kullanıcı sürümü: Pro/Fast/Vision/Code, paylaşılabilir sohbetler, misafir kullanım, OAuth, Codex editörü. |
-| **2026** | **Numex Ailesi**: Codex IDE v2.9.82 & CLI v3.3.21, Okul, Market (138 uygulama), Numexpedia, Hub & Forge, Oyun Bahçesi; aynı ekipten **Pusulam** ve **PC Doktoru v3.1**. |
+| **2026** | **Numex Ailesi**: Codex IDE v2.9.84 & CLI v3.3.23, Okul, Market (138 uygulama), Numexpedia, Hub & Forge, Oyun Bahçesi; aynı ekipten **Pusulam** ve **PC Doktoru v3.1**. |
 
 **Kurucu — Nurullah Şahin** · Kurucu & AI Mimarı. Sivas Gürün kökenli, İstanbul'da yaşayan teknoloji
 girişimcisi; 2010'dan bu yana yapay zeka ve makine öğrenmesi alanında çalışıyor. Panorama Istanbul
